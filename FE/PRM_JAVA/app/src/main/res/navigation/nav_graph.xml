@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.prm.ui.auth.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.prm.ui.auth.RegisterFragment"
+        android:label="Register">
+        <action
+            android:id="@+id/action_registerFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.prm.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_homeFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productsFragment"
+        android:name="com.example.prm.ui.products.ProductListFragment"
+        android:label="Products" />
+
+    <fragment
+        android:id="@+id/productDetailFragment"
+        android:name="com.example.prm.ui.products.ProductDetailFragment"
+        android:label="Product Detail" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.prm.ui.cart.CartFragment"
+        android:label="Cart" />
+
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.example.prm.ui.checkout.CheckoutFragment"
+        android:label="Checkout" />
+
+    <fragment
+        android:id="@+id/paymentResultFragment"
+        android:name="com.example.prm.ui.payment.PaymentResultFragment"
+        android:label="Payment Result">
+        <argument
+            android:name="orderId"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="resultCode"
+            app:argType="string"
+            android:defaultValue="-1" />
+        <deepLink app:uri="badmintonshop://payment-result?orderId={orderId}&amp;resultCode={resultCode}" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.prm.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.prm.ui.profile.MapFragment"
+        android:label="Map" />
+
+    <fragment
+        android:id="@+id/adminDashboardFragment"
+        android:name="com.example.prm.ui.admin.AdminDashboardFragment"
+        android:label="Admin Dashboard" />
+
+    <fragment
+        android:id="@+id/adminProductsFragment"
+        android:name="com.example.prm.ui.admin.AdminProductsFragment"
+        android:label="Admin Products" />
+
+    <fragment
+        android:id="@+id/adminVouchersFragment"
+        android:name="com.example.prm.ui.admin.AdminVouchersFragment"
+        android:label="Admin Vouchers" />
+
+    <fragment
+        android:id="@+id/adminCategoriesFragment"
+        android:name="com.example.prm.ui.admin.AdminCategoriesFragment"
+        android:label="Admin Categories" />
+
+    <fragment
+        android:id="@+id/adminBrandsFragment"
+        android:name="com.example.prm.ui.admin.AdminBrandsFragment"
+        android:label="Admin Brands" />
+</navigation>

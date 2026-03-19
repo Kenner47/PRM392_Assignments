@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Badmini</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="register_title">Create Account</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="full_name_hint">Full name</string>
+    <string name="phone_hint">Phone</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="go_to_register">Need an account? Sign up</string>
+    <string name="go_to_login">Already have an account? Sign in</string>
+    <string name="home_title">Badmini</string>
+    <string name="home_subtitle">Badminton Equipment Store</string>
+    <string name="logout">Logout</string>
+</resources>
